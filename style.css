@@ -1,0 +1,25 @@
+:root{
+    --accent:#ff6b6b;
+    --dark:#17202a;
+    --muted:#6c7a89;
+    --glass:rgba(225,225,225,0.08);
+} /*za master colors*/
+
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: linear-gradient(180deg, #f8f9fa, #eef9f8 0%,#eef2f6 100%);
+    color: var(--dark);
+    scroll-behavior: smooth;
+}
+.navbar-custom{
+    backdrop-filter: blur(6px);
+    background: linear-gradient(90deg:rgba(225,225,225,0.08),rgba(225,225,225,0.6));
+    transition: box-shadow 0.4s ease, padding .3s ease,background .3s ease;
+}
+
+.navbar-custom.scrolled{
+    box-shadow: 0 8px 24px rgba(225,225,225,0.08);
+    background: rgba(225,225,225,0.95);
+    padding-top:5px;
+    padding-bottom: 5px;
+}
